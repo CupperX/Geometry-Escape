@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0242997bf7f3244eab6345d58c2b24e, type: 3}
+  m_Name: NewGeneratorSpecific
+  m_EditorClassIdentifier: Assembly-CSharp::Generator
+  platformWidth: 5.581459
+  passHalfWidth: 0.3488412
+  numberOfPositions: 9
+  Positions:
+  - -2.4418883
+  - -1.744206
+  - -1.0465236
+  - -0.3488412
+  - 0.3488412
+  - 1.0465236
+  - 1.744206
+  - 2.4418883
+  minDistanceBetweenPasses: 4
+  localScaleX: 0.0625
+  PlatformPrefab: {fileID: 216498069215951498, guid: da0e85099983f8f4581b747ebd41b017, type: 3}
+  PassPrefab: {fileID: 7786318728199316509, guid: 31ef827163b81a0498ff38ce6cfcdf57, type: 3}
